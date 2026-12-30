@@ -46,17 +46,17 @@ static const uint8_t tmplens[] = {
 #define URLLEN(s) ((uint16_t)(sizeof(s) - 1))
 
 static const char* const urls[] = {
-    "https://github.com/fumiama/C302/blob/main/imgs/hitori.png",   // 後藤ひとり
-    "https://github.com/fumiama/C302/blob/main/imgs/nijika.png",   // 伊地知虹夏
-    "https://github.com/fumiama/C302/blob/main/imgs/ryo.png",      // 山田リョウ
-    "https://github.com/fumiama/C302/blob/main/imgs/ikuyo.png"     // 喜多郁代
+    "https://github.com/fumiama/C302/blob/main/imgs/hitori.png?raw=true",   // 後藤ひとり
+    "https://github.com/fumiama/C302/blob/main/imgs/nijika.png?raw=true",   // 伊地知虹夏
+    "https://github.com/fumiama/C302/blob/main/imgs/ryo.png?raw=true",      // 山田リョウ
+    "https://github.com/fumiama/C302/blob/main/imgs/ikuyo.png?raw=true"     // 喜多郁代
 };
 
 static const uint16_t urlsl[] = {
-    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/hitori.png"),
-    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/nijika.png"),
-    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/ryo.png"),
-    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/ikuyo.png")
+    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/hitori.png?raw=true"),
+    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/nijika.png?raw=true"),
+    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/ryo.png?raw=true"),
+    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/ikuyo.png?raw=true")
 };
 
 #endif /* _C302_H_ */
