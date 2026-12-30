@@ -46,17 +46,17 @@ static const uint8_t tmplens[] = {
 #define URLLEN(s) ((uint16_t)(sizeof(s) - 1))
 
 static const char* const urls[] = {
-    "https://bocchi.rocks/assets/img/page/character/hitori/main.png",   // 後藤ひとり
-    "https://bocchi.rocks/assets/img/page/character/nijika/main.png",   // 伊地知虹夏
-    "https://bocchi.rocks/assets/img/page/character/ryo/main.png",      // 山田リョウ
-    "https://bocchi.rocks/assets/img/page/character/ikuyo/main.png"     // 喜多郁代
+    "https://github.com/fumiama/C302/blob/main/imgs/hitori.png",   // 後藤ひとり
+    "https://github.com/fumiama/C302/blob/main/imgs/nijika.png",   // 伊地知虹夏
+    "https://github.com/fumiama/C302/blob/main/imgs/ryo.png",      // 山田リョウ
+    "https://github.com/fumiama/C302/blob/main/imgs/ikuyo.png"     // 喜多郁代
 };
 
 static const uint16_t urlsl[] = {
-    URLLEN("https://bocchi.rocks/assets/img/page/character/hitori/main.png"),
-    URLLEN("https://bocchi.rocks/assets/img/page/character/nijika/main.png"),
-    URLLEN("https://bocchi.rocks/assets/img/page/character/ryo/main.png"),
-    URLLEN("https://bocchi.rocks/assets/img/page/character/ikuyo/main.png")
+    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/hitori.png"),
+    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/nijika.png"),
+    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/ryo.png"),
+    URLLEN("https://github.com/fumiama/C302/blob/main/imgs/ikuyo.png")
 };
 
 #endif /* _C302_H_ */

@@ -4,4 +4,4 @@
 ## demo
 > show a random characher on each refresh
 
-![bocchi](https://counter.seku.su/c302)
+![rand-bocchi-chars](https://counter.seku.su/c302)
